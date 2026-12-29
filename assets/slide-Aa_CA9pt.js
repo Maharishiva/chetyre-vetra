@@ -1,0 +1,1 @@
+export{n as shot}from"./slide-DbTTL3s-.js";
